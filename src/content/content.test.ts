@@ -24,13 +24,15 @@ describe("site content", () => {
   it("names the contract client only by the approved descriptor", () => {
     const contract = experience.find((e) => e.id === "exp-contract")!;
     expect(contract.org.confidential).toBe(true);
-    expect(contract.summary.en).toContain("transactional platform with wallet and ledger (confidential client, NDA)");
+    expect(contract.summary.en).toContain("transactional platform (confidential client)");
+    expect(allText).not.toMatch(/\bNDA\b|\bledger\b/);
     expect(contract.highlights.some((h) => /co-led/i.test(h.text.en))).toBe(true);
   });
 
   it("labels the clinic product a pilot, never live", () => {
     expect(getProject("clinic-receptionist")?.status).toBe("pilot");
     expect(allText).not.toMatch(/in production with clinics|serving patients|paying clinics/i);
+    expect(allText).not.toMatch(/go-live|เปิดใช้งานจริง/i);
   });
 
   it("drops hidden entries from everything the pages read", () => {
