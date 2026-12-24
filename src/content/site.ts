@@ -35,13 +35,13 @@ const content: SiteContentInput = {
     bioLong: {
       en: [
         "I'm Kittipong Khonthong, King to most people: a senior full-stack engineer with seven years of production experience across frontend, backend and DevOps. I build systems end to end and keep running them after they ship.",
-        "Since 2022 I have worked part-time, remotely, on a real-time transactional platform with wallet and ledger for a confidential client: event-driven NestJS services on Kafka and MongoDB, releases to AWS EKS, and a back-office rebuild in Next.js that I co-led. From 2022 to 2026 I was also Tech Lead for AnyMind Group's EC Platform, leading a team of 5 to 8 engineers that delivered Shopify storefronts, apps and headless builds for 10+ brands, including Mizuno Thailand. Before that I was a full-stack developer at ZyGen, shipping React, Next.js, Angular and NestJS applications on Docker and GKE.",
-        "Since April 2026 I run Vesperwerk, a small software studio. Its first product is an AI phone and LINE receptionist for dental clinics, now in pilot with a clinic (go-live expected October 2026). Deterministic checks in code review each reply before it reaches a patient, under rules that block diagnoses, dosing advice and cure claims. I build with teams of AI coding agents in Helm, my own macOS workspace: the spec comes first, and releases wait for my approval.",
+        "Since 2022 I have worked part-time, remotely, on a real-time transactional platform for a confidential client: event-driven NestJS services on Kafka and MongoDB, releases to AWS EKS, and a back-office rebuild in Next.js that I co-led. From 2022 to 2026 I was also Tech Lead for AnyMind Group's EC Platform, leading a team of 5 to 8 engineers that delivered Shopify storefronts, apps and headless builds for 10+ brands, including Mizuno Thailand. Before that I was a full-stack developer at ZyGen, shipping React, Next.js, Angular and NestJS applications on Docker and GKE.",
+        "Since April 2026 I run Vesperwerk, a small software studio. Its first product is an AI phone and LINE receptionist for dental clinics, now in pilot with a clinic. Deterministic checks in code review each reply before it reaches a patient, under rules that block diagnoses, dosing advice and cure claims. I build with teams of AI coding agents in Helm, my own macOS workspace: the spec comes first, and releases wait for my approval.",
       ],
       th: [
         "ผมชื่อกฤติพงษ์ ก้อนทอง คนส่วนใหญ่เรียกผมว่าคิง เป็นวิศวกร full-stack ระดับ senior ทำระบบที่ใช้งานจริงมา 7 ปี ครอบคลุมทั้ง frontend, backend และ DevOps ผมสร้างระบบครบทั้งระบบ และดูแลต่อหลังจากปล่อยใช้งานแล้ว",
-        "ตั้งแต่ปี 2022 ผมรับงานพาร์ตไทม์แบบทำงานทางไกล บนแพลตฟอร์มธุรกรรมแบบเรียลไทม์ที่มี wallet และ ledger ให้ลูกค้าที่ไม่เปิดเผยชื่อ ทั้งบริการ NestJS แบบ event-driven บน Kafka และ MongoDB การ release ขึ้น AWS EKS และการสร้างระบบหลังบ้านใหม่ด้วย Next.js ที่ผมร่วมนำ ช่วงปี 2022 ถึง 2026 ผมยังเป็น Tech Lead ดูแล EC Platform ของ AnyMind Group นำทีมวิศวกร 5 ถึง 8 คน ส่งมอบหน้าร้าน แอป และระบบ headless บน Shopify ให้แบรนด์มากกว่า 10 แบรนด์ รวมถึง Mizuno Thailand ก่อนหน้านั้นผมเป็นนักพัฒนา full-stack ที่ ZyGen ทำแอปด้วย React, Next.js, Angular และ NestJS บน Docker และ GKE",
-        "ตั้งแต่เมษายน 2026 ผมทำ Vesperwerk สตูดิโอซอฟต์แวร์เล็ก ๆ ผลงานแรกคือผู้ช่วย AI รับสายและตอบแชท LINE ให้คลินิกทันตกรรม ตอนนี้อยู่ในช่วงนำร่องกับคลินิกหนึ่งแห่ง (คาดว่าจะเปิดใช้งานจริงตุลาคม 2026) มีชุดตรวจตามกฎที่กำหนดไว้ในโค้ด (deterministic) ตรวจทุกคำตอบก่อนส่งถึงคนไข้ โดยมีกฎบล็อกการวินิจฉัย การแนะนำขนาดยา และการอ้างว่ารักษาหาย ผมทำงานกับทีม AI agent ช่วยเขียนโค้ดใน Helm พื้นที่ทำงานบน macOS ที่ผมสร้างเอง โดยเขียน spec ก่อนเสมอ และทุก release ต้องรอผมอนุมัติ",
+        "ตั้งแต่ปี 2022 ผมรับงานพาร์ตไทม์แบบทำงานทางไกล บนแพลตฟอร์มธุรกรรมแบบเรียลไทม์ให้ลูกค้าที่ไม่เปิดเผยชื่อ ทั้งบริการ NestJS แบบ event-driven บน Kafka และ MongoDB การ release ขึ้น AWS EKS และการสร้างระบบหลังบ้านใหม่ด้วย Next.js ที่ผมร่วมนำ ช่วงปี 2022 ถึง 2026 ผมยังเป็น Tech Lead ดูแล EC Platform ของ AnyMind Group นำทีมวิศวกร 5 ถึง 8 คน ส่งมอบหน้าร้าน แอป และระบบ headless บน Shopify ให้แบรนด์มากกว่า 10 แบรนด์ รวมถึง Mizuno Thailand ก่อนหน้านั้นผมเป็นนักพัฒนา full-stack ที่ ZyGen ทำแอปด้วย React, Next.js, Angular และ NestJS บน Docker และ GKE",
+        "ตั้งแต่เมษายน 2026 ผมทำ Vesperwerk สตูดิโอซอฟต์แวร์เล็ก ๆ ผลงานแรกคือผู้ช่วย AI รับสายและตอบแชท LINE ให้คลินิกทันตกรรม ตอนนี้อยู่ในช่วงนำร่องกับคลินิกหนึ่งแห่ง มีชุดตรวจตามกฎที่กำหนดไว้ในโค้ด (deterministic) ตรวจทุกคำตอบก่อนส่งถึงคนไข้ โดยมีกฎบล็อกการวินิจฉัย การแนะนำขนาดยา และการอ้างว่ารักษาหาย ผมทำงานกับทีม AI agent ช่วยเขียนโค้ดใน Helm พื้นที่ทำงานบน macOS ที่ผมสร้างเอง โดยเขียน spec ก่อนเสมอ และทุก release ต้องรอผมอนุมัติ",
       ],
     },
     location: {
@@ -124,8 +124,8 @@ const content: SiteContentInput = {
       highlights: [
         {
           text: {
-            en: "Built an AI phone and LINE receptionist for dental clinics, now in pilot with a clinic (go-live expected October 2026), with a staff back office on Fastify, Twilio and the LINE Messaging API.",
-            th: "สร้างผู้ช่วย AI รับสายและตอบแชท LINE ให้คลินิกทันตกรรม ตอนนี้อยู่ในช่วงนำร่องกับคลินิกหนึ่งแห่ง (คาดว่าจะเปิดใช้งานจริงตุลาคม 2026) พร้อมระบบหลังบ้านสำหรับพนักงานคลินิก ด้วย Fastify, Twilio และ LINE Messaging API",
+            en: "Built an AI phone and LINE receptionist for dental clinics, now in pilot with a clinic, with a staff back office on Fastify, Twilio and the LINE Messaging API.",
+            th: "สร้างผู้ช่วย AI รับสายและตอบแชท LINE ให้คลินิกทันตกรรม ตอนนี้อยู่ในช่วงนำร่องกับคลินิกหนึ่งแห่ง พร้อมระบบหลังบ้านสำหรับพนักงานคลินิก ด้วย Fastify, Twilio และ LINE Messaging API",
           },
           provenance: { claimId: "exp-founder.bullet-1", source: "CLAIMS", confidence: "VERIFIED" },
         },
@@ -170,16 +170,16 @@ const content: SiteContentInput = {
       end: "present",
       location: { en: "Remote", th: "ทำงานทางไกล" },
       summary: {
-        en: "Real-time transactional platform with wallet and ledger (confidential client, NDA), part-time contract.",
-        th: "แพลตฟอร์มธุรกรรมแบบเรียลไทม์ที่มี wallet และ ledger (ลูกค้าที่ไม่เปิดเผยชื่อ ภายใต้ NDA) สัญญาจ้างแบบพาร์ตไทม์",
+        en: "Real-time transactional platform (confidential client), part-time contract.",
+        th: "แพลตฟอร์มธุรกรรมแบบเรียลไทม์ (ลูกค้าที่ไม่เปิดเผยชื่อ) สัญญาจ้างแบบพาร์ตไทม์",
       },
       stack: ["TypeScript", "NestJS", "Kafka", "MongoDB", "Next.js", "AWS EKS", "Terragrunt", "GitHub Actions"],
       visibility: "public",
       highlights: [
         {
           text: {
-            en: "Full-stack and DevOps engineer on a real-time platform with wallet and ledger: 6,000+ daily active users, 18 repositories, web team of up to 13 engineers.",
-            th: "ทำงาน full-stack และ DevOps บนแพลตฟอร์มเรียลไทม์ที่มี wallet และ ledger: ผู้ใช้งานต่อวันมากกว่า 6,000 คน 18 repository และทีมเว็บสูงสุด 13 คน",
+            en: "Full-stack and DevOps engineer on a real-time transactional platform: 6,000+ daily active users, 18 repositories, web team of up to 13 engineers.",
+            th: "ทำงาน full-stack และ DevOps บนแพลตฟอร์มธุรกรรมแบบเรียลไทม์: ผู้ใช้งานต่อวันมากกว่า 6,000 คน 18 repository และทีมเว็บสูงสุด 13 คน",
           },
           provenance: { claimId: "exp-contract.bullet-1 (v1.7)", source: "CLAIMS", confidence: "STATED" },
         },
@@ -306,8 +306,8 @@ const content: SiteContentInput = {
       name: "Clinic AI receptionist",
       aliases: ["AI receptionist", "dental clinic", "คลินิกทันตกรรม"],
       tagline: {
-        en: "An AI phone and LINE receptionist for dental clinics, with code that checks replies against set rules. In pilot; go-live expected October 2026.",
-        th: "ผู้ช่วย AI รับสายและตอบแชท LINE ให้คลินิกทันตกรรม พร้อมโค้ดตรวจคำตอบตามกฎที่กำหนด อยู่ในช่วงนำร่อง คาดว่าจะเปิดใช้งานจริงตุลาคม 2026",
+        en: "An AI phone and LINE receptionist for dental clinics, with code that checks replies against set rules. In pilot with a clinic.",
+        th: "ผู้ช่วย AI รับสายและตอบแชท LINE ให้คลินิกทันตกรรม พร้อมโค้ดตรวจคำตอบตามกฎที่กำหนด อยู่ในช่วงนำร่องกับคลินิกหนึ่งแห่ง",
       },
       kind: "product",
       area: "ai",
@@ -347,8 +347,8 @@ const content: SiteContentInput = {
         },
         {
           text: {
-            en: "In pilot with a dental clinic, go-live expected October 2026. Production has run on a dedicated phone number since July 2026, with gated releases and one-step rollback.",
-            th: "อยู่ในช่วงนำร่องกับคลินิกทันตกรรม คาดว่าจะเปิดใช้งานจริงตุลาคม 2026 ระบบ production รันบนเบอร์โทรเฉพาะมาตั้งแต่กรกฎาคม 2026 ทุก release ต้องผ่านด่านตรวจ และย้อนกลับได้ในขั้นตอนเดียว",
+            en: "In pilot with a dental clinic. Production has run on a dedicated phone number since July 2026, with gated releases and one-step rollback.",
+            th: "อยู่ในช่วงนำร่องกับคลินิกทันตกรรม ระบบ production รันบนเบอร์โทรเฉพาะมาตั้งแต่กรกฎาคม 2026 ทุก release ต้องผ่านด่านตรวจ และย้อนกลับได้ในขั้นตอนเดียว",
           },
           provenance: { claimId: "exp-founder.bullet-4", source: "CLAIMS", confidence: "VERIFIED" },
         },

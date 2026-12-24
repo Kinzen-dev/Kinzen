@@ -265,8 +265,8 @@ const clinic: PlateSpec = {
       ],
       at: [40, 50],
       lines: {
-        en: ["Dedicated phone number since July 2026;", "pilot, go-live expected October 2026"],
-        th: ["เบอร์โทรเฉพาะตั้งแต่กรกฎาคม 2026", "ช่วงนำร่อง คาดว่าเปิดใช้งานจริงตุลาคม 2026"],
+        en: ["Dedicated phone number since July 2026;", "in pilot with a dental clinic"],
+        th: ["เบอร์โทรเฉพาะตั้งแต่กรกฎาคม 2026", "อยู่ในช่วงนำร่องกับคลินิกทันตกรรม"],
       },
     },
   ],

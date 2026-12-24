@@ -10,7 +10,7 @@ const flatten = (html: string) =>
     .replace(/&amp;/g, "&")
     .replace(/\s+/g, " ");
 
-const DESCRIPTOR = "Real-time transactional platform with wallet and ledger (confidential client, NDA)";
+const DESCRIPTOR = "Real-time transactional platform (confidential client)";
 
 test.describe("v4 content", () => {
   test("the clinic case lives at /work/clinic-receptionist and says pilot", async ({ request }) => {
@@ -23,7 +23,8 @@ test.describe("v4 content", () => {
     }
     const en = flatten(await (await request.get("/work/clinic-receptionist")).text());
     expect(en).toContain("Pilot");
-    expect(en).toContain("go-live expected October 2026");
+    expect(en).toContain("In pilot with a dental clinic");
+    expect(en).not.toMatch(/go-live expected/i);
   });
 
   test("experience runs Vesperwerk, contract, AnyMind, ZyGen with the approved descriptor", async ({ page }) => {

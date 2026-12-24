@@ -35,7 +35,7 @@ const en = {
     {
       title: "The checked reply goes out, and is logged",
       text: "The patient gets a reply that passed the rules and an offer to book. Staff see the whole conversation in the back office.",
-      fact: "In pilot with a dental clinic, go-live expected October 2026. On a dedicated phone number since July 2026, with gated releases and one-step rollback.",
+      fact: "In pilot with a dental clinic. On a dedicated phone number since July 2026, with gated releases and one-step rollback.",
     },
   ],
   finaleEyebrow: "Try it yourself",
@@ -206,7 +206,7 @@ const th: ClinicCopy = {
     {
       title: "ส่งคำตอบที่ผ่านกฎ แล้วบันทึกไว้",
       text: "คนไข้ได้รับคำตอบที่ผ่านกฎ พร้อมข้อเสนอให้จองคิว พนักงานเห็นบทสนทนาทั้งหมดในระบบหลังบ้าน",
-      fact: "อยู่ในช่วงนำร่องกับคลินิกทันตกรรม คาดว่าจะเปิดใช้งานจริงตุลาคม 2026 รันบนเบอร์โทรเฉพาะมาตั้งแต่กรกฎาคม 2026 ทุก release ผ่านด่านตรวจ และย้อนกลับได้ในขั้นตอนเดียว",
+      fact: "อยู่ในช่วงนำร่องกับคลินิกทันตกรรม รันบนเบอร์โทรเฉพาะมาตั้งแต่กรกฎาคม 2026 ทุก release ผ่านด่านตรวจ และย้อนกลับได้ในขั้นตอนเดียว",
     },
   ],
   finaleEyebrow: "ลองเล่นเอง",
